@@ -34,4 +34,8 @@ echo ""
 echo "Running module README validation..."
 ./scripts/check-module-readmes.py
 
+echo ""
+echo "Running local link validation..."
+./scripts/check-local-links.py
+
 echo "✓ All toolkit validation checks passed."
