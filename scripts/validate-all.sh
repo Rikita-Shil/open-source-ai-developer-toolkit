@@ -38,4 +38,8 @@ echo ""
 echo "Running local link validation..."
 ./scripts/check-local-links.py
 
+echo ""
+echo "Running Markdown heading validation..."
+./scripts/check-markdown-headings.py
+
 echo "✓ All toolkit validation checks passed."
